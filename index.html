@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ServiceDesk ITSM · Demo académica</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="css/app.css" rel="stylesheet">
+</head>
+<body>
+<div class="ambient"><i></i><i></i><i></i></div>
+<div id="app"></div>
+<div id="toasts" class="toast-container position-fixed bottom-0 end-0 p-3"></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<!-- Scripts clásicos (no módulos) para que funcione abriendo index.html directamente o desde XAMPP -->
+<!-- Firebase -->
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-storage-compat.js"></script>
+
+<!-- Configuración -->
+<script src="js/firebase-config.js"></script>
+
+<!-- Datos -->
+<script src="js/data.js"></script>
+
+<!-- Permisos y lógica -->
+<script src="js/permissions.js"></script>
+<script src="js/ans.js"></script>
+<script src="js/services.js"></script>
+<script src="js/demo.js"></script>
+
+<!-- Interfaz -->
+<script src="js/ui.js"></script>
+
+<script>
+    ITSM.UI.start();
+</script>
+</body>
+</html>
